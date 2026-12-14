@@ -600,13 +600,13 @@ export default function LMSPage() {
                 <ExternalLink className="w-4 h-4" />
               </a>
 
-              <button
-                onClick={() => openEnrollModal("JVM LMS Access Inquiry", "Course & LMS Assistance")}
-                className="bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-[#1E2B88] dark:text-white font-extrabold px-7 py-4 rounded-2xl text-base border border-slate-300 dark:border-slate-700 shadow-sm transition-all flex items-center gap-2 cursor-pointer"
+              <a
+                href='tel:+918446284162'
+                className='bg-white dark:bg-slate-800 hover:bg-slate-100 dark:hover:bg-slate-700 text-[#1E2B88] dark:text-white font-extrabold px-7 py-4 rounded-2xl text-base border border-slate-300 dark:border-slate-700 shadow-sm transition-all flex items-center gap-2 cursor-pointer'
               >
-                <Sparkles className="w-5 h-5 text-[#E01E6A]" />
+                <Sparkles className='w-5 h-5 text-[#E01E6A]' />
                 <span>Need Help Logging In?</span>
-              </button>
+              </a>
             </div>
           </div>
         </section>
