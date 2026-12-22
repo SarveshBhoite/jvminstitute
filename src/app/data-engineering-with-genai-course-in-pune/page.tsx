@@ -551,7 +551,7 @@ export default function DataEngineeringWithGenAICoursePage() {
                   className="inline-flex items-center gap-1.5 px-2.5 py-1 sm:px-3.5 sm:py-1.5 rounded-full bg-purple-100/90 dark:bg-purple-950/90 border border-purple-200 dark:border-purple-800 text-[#7C3AED] dark:text-[#A78BFA] text-[10px] sm:text-xs font-black tracking-widest uppercase shadow-xs"
                 >
                   <BrainCircuit className="w-3.5 h-3.5 text-purple-600 dark:text-purple-400" />
-                  <span>NEXT-GEN AI TRACK • DATA ENGINEERING WITH GEN AI IN PUNE</span>
+                  <span>NEXT-Agentic AI TRACK • DATA ENGINEERING WITH GEN AI IN PUNE</span>
                 </motion.div>
 
                 {/* Animated Headline */}
@@ -599,7 +599,7 @@ export default function DataEngineeringWithGenAICoursePage() {
                     className="p-2 sm:p-3 rounded-xl bg-white dark:bg-slate-900 border border-indigo-100 dark:border-slate-800 shadow-xs text-center sm:text-left"
                   >
                     <div className="text-base sm:text-2xl font-black text-indigo-600 dark:text-indigo-400">4.8x</div>
-                    <div className="text-[9px] sm:text-[11px] font-extrabold text-slate-700 dark:text-slate-300 mt-0.5">GenAI Data Hiring</div>
+                    <div className="text-[9px] sm:text-[11px] font-extrabold text-slate-700 dark:text-slate-300 mt-0.5">AgenticAI Data Hiring</div>
                   </motion.div>
 
                   <motion.div
@@ -674,7 +674,7 @@ export default function DataEngineeringWithGenAICoursePage() {
                   </div>
 
                   <h3 className="text-base sm:text-2xl font-extrabold tracking-tight leading-snug">
-                    Master Enterprise Data Infrastructure &amp; GenAI Architecture
+                    Master Enterprise Data Infrastructure &amp; AgenticAI Architecture
                   </h3>
 
                   <ul className="space-y-1.5 sm:space-y-2.5 text-[11px] sm:text-xs font-medium text-slate-200">

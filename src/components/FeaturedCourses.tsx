@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import LeadEnquiryModal, { openEnrollModal } from "@/components/LeadEnquiryModal";
 import ClaudeIcon from "@/components/icons/ClaudeIcon";
 import DataEngineeringIcon from "@/components/icons/DataEngineeringIcon";
+import AgenticAiIcon from "@/components/icons/AgenticAiIcon";
 import {
   Database,
   Code2,
@@ -135,6 +136,26 @@ const coursesData = [
       "Portfolio Development & Placement Support",
     ],
     glowClass: "hover:border-purple-500 hover:shadow-[0_0_35px_rgba(147,51,234,0.35)] dark:hover:shadow-[0_0_40px_rgba(168,85,247,0.4)]",
+  },
+  {
+    id: "data-engineering-agentic-ai",
+    slug: "data-engineering-with-agentic-ai-course-in-pune",
+    title: "Data Engineering with Agentic AI",
+    badge: "Trending Program",
+    description: "Build autonomous, self-healing data pipelines and multi-agent workflows by combining modern Data Engineering (SQL, Python, Spark, Airflow, Databricks) with Agentic AI frameworks, MCP, and tool-using LLM agents.",
+    duration: "6 Months",
+    mode: "Offline & Online",
+    icon: AgenticAiIcon,
+    isTopRanked: true,
+    highlights: [
+      "SQL, Python, PySpark, Airflow & Databricks",
+      "Autonomous AI Agents with LangGraph & CrewAI",
+      "Model Context Protocol (MCP) & Tool-Use Pipelines",
+      "Self-Healing ETL & Agentic Data Orchestration",
+      "Enterprise Multi-Agent Capstone Projects",
+      "Placement & Interview Preparation",
+    ],
+    glowClass: "hover:border-cyan-500 hover:shadow-[0_0_35px_rgba(6,182,212,0.35)] dark:hover:shadow-[0_0_40px_rgba(34,211,238,0.4)]",
   },
 ];
 
