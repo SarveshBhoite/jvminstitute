@@ -557,7 +557,7 @@ export default function DataEngineeringWithAgenticAICoursePage() {
                   className="space-y-1.5 text-slate-600 dark:text-slate-300 text-xs sm:text-sm leading-relaxed font-normal"
                 >
                   <p>
-                    Transform into a high-demand Data &amp; AI Engineer by mastering PySpark distributed pipelines, Databricks Medallion Lakehouse, Apache Airflow orchestration, Multi-Cloud Data Warehouses (AWS, Azure &amp; GCP), and Gen AI RAG Workflows with Vector Databases.
+                    As organizations increasingly became data-driven, JVM Institute launched its Data Engineering Program. Learners gained practical exposure to technologies.
                   </p>
                   <p className="hidden sm:block">
                     JVM Institute&apos;s industry-accredited program bridges Big Data engineering with enterprise LLM architectures, featuring 85%+ live hands-on cloud labs and <strong className="text-slate-900 dark:text-white font-bold underline decoration-[#E01E6A] dark:decoration-pink-500">100% Placement Support</strong> with direct MNC interview referrals in Pune.

@@ -157,6 +157,26 @@ const coursesData = [
     ],
     glowClass: "hover:border-cyan-500 hover:shadow-[0_0_35px_rgba(6,182,212,0.35)] dark:hover:shadow-[0_0_40px_rgba(34,211,238,0.4)]",
   },
+  {
+    id: "ai-engineering",
+    slug: "ai-engineering-course-in-pune",
+    title: "AI Engineering",
+    badge: "In-Demand Track",
+    description: "Master end-to-end AI Engineering: LLMs, RAG, Agentic AI, Fine-Tuning, Vector Databases, FastAPI, Docker, and production AI system deployment.",
+    duration: "6 Months",
+    mode: "Offline & Online",
+    icon: Cpu,
+    isTopRanked: true,
+    highlights: [
+      "Python, LLMs, Prompt Engineering & RAG",
+      "LangChain, LangGraph, CrewAI & MCP",
+      "Vector Databases (FAISS, ChromaDB, Pinecone)",
+      "Model Fine-Tuning, Evaluation & LLMOps",
+      "FastAPI, Docker & Cloud AI Deployment",
+      "Placement & Interview Preparation",
+    ],
+    glowClass: "hover:border-violet-500 hover:shadow-[0_0_35px_rgba(139,92,246,0.35)] dark:hover:shadow-[0_0_40px_rgba(167,139,250,0.4)]",
+  },
 ];
 
 
