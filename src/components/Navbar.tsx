@@ -126,180 +126,172 @@ export default function Navbar() {
               </button>
 
               {coursesDropdownOpen && (
-                <div className="absolute top-full left-0 mt-1 w-[620px] bg-white dark:bg-[#0F172A] rounded-3xl p-4 shadow-2xl border border-slate-200/90 dark:border-slate-800 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
-                  <div className="px-3 py-1.5 mb-2 text-[11px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+                <div className="absolute top-full left-0 lg:-left-28 xl:-left-12 mt-1 lg:w-[820px] xl:w-[900px] max-w-[calc(100vw-2rem)] bg-white dark:bg-[#0F172A] rounded-3xl p-4 shadow-2xl border border-slate-200/90 dark:border-slate-800 z-50 animate-in fade-in slide-in-from-top-2 duration-150">
+                  <div className="px-3 py-1.5 mb-2.5 text-[11px] font-extrabold uppercase tracking-wider text-slate-400 dark:text-slate-500 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
                     <span>Industry Specialized Programs</span>
-                    <span className="text-[10px] text-purple-600 dark:text-purple-400 font-bold">6 Career Tracks</span>
+                    <span className="text-[10px] text-purple-600 dark:text-purple-400 font-bold">9 Career Tracks</span>
                   </div>
 
-                  {/* 2-Column Grid (3 courses in Left Column, 3 courses in Right Column) */}
-                  <div className="grid grid-cols-2 gap-3">
-                    
-                    {/* Left Column (Courses 1 - 3) */}
-                    <div className="space-y-1.5">
-                      {/* 1. Data Engineering */}
-                      <Link 
-                        href="/data-engineering-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
-                      >
-                        <div className="p-2.5 rounded-xl bg-purple-100 dark:bg-purple-950/60 text-[#1E2B88] dark:text-purple-300 shrink-0 mt-0.5">
-                          <Database className="w-4 h-4 text-[#E01E6A] dark:text-pink-400" />
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                              Data Engineering
-                            </span>
-                            <span className="text-[9px] bg-[#1E2B88] text-white px-1.5 py-0.2 rounded font-extrabold">Top 1</span>
-                          </div>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">PySpark, Databricks, AWS & SQL</p>
-                        </div>
-                      </Link>
-
-                      {/* 2. Data Engineering with Gen AI */}
-                      <Link 
-                        href="/data-engineering-with-genai-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
-                      >
-                        <div className="p-2.5 rounded-xl bg-purple-100 dark:bg-purple-950/60 text-[#7C248C] dark:text-purple-300 shrink-0 mt-0.5">
-                          <Sparkles className="w-4 h-4 text-[#7C248C] dark:text-purple-400" />
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                              Data Engineering with GenAI
-                            </span>
-                            <span className="text-[9px] bg-[#7C248C] text-white px-1.5 py-0.2 rounded font-extrabold">Flagship</span>
-                          </div>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LLMs, Vector DBs, PySpark & Azure</p>
-                        </div>
-                      </Link>
-
-                      {/* Data Engineering with Agentic AI */}
-                      <Link 
-                        href="/data-engineering-with-agentic-ai-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
-                      >
-                        <div className="p-2.5 rounded-xl bg-cyan-100 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 shrink-0 mt-0.5">
-                          <Sparkles className="w-4 h-4 text-cyan-700 dark:text-cyan-400" />
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                              Data Engineering with Agentic AI
-                            </span>
-                            <span className="text-[9px] bg-cyan-600 text-white px-1.5 py-0.2 rounded font-extrabold">Trending</span>
-                          </div>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & PySpark</p>
-                        </div>
-                      </Link>
-
-                      {/* AI Engineering */}
-                      <Link 
-                        href="/ai-engineering-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
-                      >
-                        <div className="p-2.5 rounded-xl bg-violet-100 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 shrink-0 mt-0.5">
-                          <Sparkles className="w-4 h-4 text-violet-700 dark:text-violet-400" />
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                              AI Engineering
-                            </span>
-                            <span className="text-[9px] bg-violet-600 text-white px-1.5 py-0.2 rounded font-extrabold">New</span>
-                          </div>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LLMs, Claude AI, RAG & AI Agents</p>
-                        </div>
-                      </Link>
-
-                      {/* Agentic AI */}
-                      <Link 
-                        href="/agentic-ai-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
-                      >
-                        <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 shrink-0 mt-0.5">
-                          <Sparkles className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
-                        </div>
-                        <div>
-                          <div className="flex items-center gap-1.5">
-                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                              Agentic AI
-                            </span>
-                            <span className="text-[9px] bg-emerald-600 text-white px-1.5 py-0.2 rounded font-extrabold">Autonomous</span>
-                          </div>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & Agents</p>
-                        </div>
-                      </Link>
-
-                      {/* 3. Basic AI & ML */}
-                      <Link 
-                        href="/basic-ai-ml-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group"
-                      >
-                        <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5">
-                          <Code2 className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                            Basic AI & Machine Learning
+                  {/* Balanced 3x3 Grid (9 courses side by side, no empty slots) */}
+                  <div className="grid grid-cols-3 gap-2.5">
+                    {/* 1. Data Engineering */}
+                    <Link 
+                      href="/data-engineering-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-purple-100 dark:bg-purple-950/60 text-[#1E2B88] dark:text-purple-300 shrink-0 mt-0.5">
+                        <Database className="w-4 h-4 text-[#E01E6A] dark:text-pink-400" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center flex-wrap gap-1.5">
+                          <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                            Data Engineering
                           </span>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">Python, Statistics, EDA & ML Intro</p>
+                          <span className="text-[9px] bg-[#1E2B88] text-white px-1.5 py-0.5 rounded font-extrabold shrink-0">Top 1</span>
                         </div>
-                      </Link>
-                    </div>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">PySpark, Databricks, AWS & SQL</p>
+                      </div>
+                    </Link>
 
-                    {/* Right Column (Courses 4 - 6) */}
-                    <div className="space-y-1.5">
-                      {/* 4. Advanced AI & Machine Learning */}
-                      <Link 
-                        href="/advanced-ai-ml-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group"
-                      >
-                        <div className="p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5">
-                          <BrainCircuit className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                            Advanced AI & ML
+                    {/* 2. Data Engineering with Gen AI */}
+                    <Link 
+                      href="/data-engineering-with-genai-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-purple-100 dark:bg-purple-950/60 text-[#7C248C] dark:text-purple-300 shrink-0 mt-0.5">
+                        <Sparkles className="w-4 h-4 text-[#7C248C] dark:text-purple-400" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center flex-wrap gap-1.5">
+                          <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                            Data Engineering with GenAI
                           </span>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">PyTorch, Deep Learning & MLOps</p>
+                          <span className="text-[9px] bg-[#7C248C] text-white px-1.5 py-0.5 rounded font-extrabold shrink-0">Flagship</span>
                         </div>
-                      </Link>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LLMs, Vector DBs, PySpark & Azure</p>
+                      </div>
+                    </Link>
 
-                      {/* 5. Cloud AI Course */}
-                      <Link 
-                        href="/claude-ai-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group"
-                      >
-                        <div className="p-2.5 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5">
-                          <Cpu className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                            Claude & Cloud AI
+                    {/* 3. Data Engineering with Agentic AI */}
+                    <Link 
+                      href="/data-engineering-with-agentic-ai-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-cyan-100 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 shrink-0 mt-0.5">
+                        <Sparkles className="w-4 h-4 text-cyan-700 dark:text-cyan-400" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center flex-wrap gap-1.5">
+                          <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                            Data Engineering with Agentic AI
                           </span>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">Claude 3.5, Context & Multi-Cloud AI</p>
+                          <span className="text-[9px] bg-cyan-600 text-white px-1.5 py-0.5 rounded font-extrabold shrink-0">Trending</span>
                         </div>
-                      </Link>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & PySpark</p>
+                      </div>
+                    </Link>
 
-                      {/* 6. Generative AI Specialization */}
-                      <Link 
-                        href="/generative-ai-course-in-pune" 
-                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group"
-                      >
-                        <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5">
-                          <Sparkles className="w-4 h-4" />
-                        </div>
-                        <div>
-                          <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                            Generative AI Specialization
+                    {/* 4. AI Engineering */}
+                    <Link 
+                      href="/ai-engineering-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-violet-100 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 shrink-0 mt-0.5">
+                        <Sparkles className="w-4 h-4 text-violet-700 dark:text-violet-400" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center flex-wrap gap-1.5">
+                          <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                            AI Engineering
                           </span>
-                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">ChatGPT, LangChain, RAG & CrewAI</p>
+                          <span className="text-[9px] bg-violet-600 text-white px-1.5 py-0.5 rounded font-extrabold shrink-0">New</span>
                         </div>
-                      </Link>
-                    </div>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LLMs, Claude AI, RAG & AI Agents</p>
+                      </div>
+                    </Link>
 
+                    {/* 5. Agentic AI */}
+                    <Link 
+                      href="/agentic-ai-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 shrink-0 mt-0.5">
+                        <Sparkles className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <div className="flex items-center flex-wrap gap-1.5">
+                          <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                            Agentic AI
+                          </span>
+                          <span className="text-[9px] bg-emerald-600 text-white px-1.5 py-0.5 rounded font-extrabold shrink-0">Autonomous</span>
+                        </div>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & Agents</p>
+                      </div>
+                    </Link>
+
+                    {/* 6. Generative AI Specialization */}
+                    <Link 
+                      href="/generative-ai-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-slate-200/70 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 shrink-0 mt-0.5">
+                        <Sparkles className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                          Generative AI Specialization
+                        </span>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">ChatGPT, LangChain, RAG & CrewAI</p>
+                      </div>
+                    </Link>
+
+                    {/* 7. Basic AI & ML */}
+                    <Link 
+                      href="/basic-ai-ml-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-slate-200/70 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5">
+                        <Code2 className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                          Basic AI & Machine Learning
+                        </span>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">Python, Statistics, EDA & ML Intro</p>
+                      </div>
+                    </Link>
+
+                    {/* 8. Advanced AI & Machine Learning */}
+                    <Link 
+                      href="/advanced-ai-ml-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-slate-200/70 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 text-indigo-600 dark:text-indigo-400 shrink-0 mt-0.5">
+                        <BrainCircuit className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                          Advanced AI & ML
+                        </span>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">PyTorch, Deep Learning & MLOps</p>
+                      </div>
+                    </Link>
+
+                    {/* 9. Claude & Cloud AI */}
+                    <Link 
+                      href="/claude-ai-course-in-pune" 
+                      className="flex items-start gap-2.5 p-2.5 rounded-2xl hover:bg-slate-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-slate-200/70 dark:hover:border-slate-700"
+                    >
+                      <div className="p-2.5 rounded-xl bg-sky-50 dark:bg-sky-950/60 text-sky-600 dark:text-sky-400 shrink-0 mt-0.5">
+                        <Cpu className="w-4 h-4" />
+                      </div>
+                      <div className="min-w-0 flex-1">
+                        <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                          Claude & Cloud AI
+                        </span>
+                        <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">Claude 3.5, Context & Multi-Cloud AI</p>
+                      </div>
+                    </Link>
                   </div>
 
                   {/* Footer Catalog Bar */}
