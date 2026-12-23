@@ -91,28 +91,6 @@ const coursesData = [
     entranceAnim: { x: -50, opacity: 0 }
   },
   {
-    id: "de-genai",
-    badge: "🤖 Next-Gen AI Track",
-    badgeColor: "bg-pink-100 text-pink-700 dark:bg-pink-950/80 dark:text-pink-300 border-pink-200 dark:border-pink-800",
-    title: "Data Engineering with Gen AI",
-    desc: "Combine modern Data Engineering with Large Language Models, AI-powered automation, Retrieval-Augmented Generation (RAG), AI Data Pipelines, Vector Databases, Prompt Engineering, and Intelligent Analytics.",
-    image: "/dataengineeringwithgenai.jpeg",
-    url: "/data-engineering-with-genai-course-in-pune",
-    duration: "6 Months",
-    mode: "Offline & Online Mode",
-    level: "All Levels Welcome",
-    projects: "20+ Enterprise Projects",
-    placement: "100% Placement Support",
-    technologies: ["SQL", "Python", "Spark", "Databricks", "Airflow", "GCP", "Azure", "Gen AI", "OpenAI", "LangChain", "MCP", "AI Agents", "Vector Databases", "RAG"],
-    highlights: [
-      "Roadmap: SQL → Python → Spark → Databricks → Airflow → GCP → Azure → Gen AI",
-      "Build AI-powered data pipelines, enterprise copilots & intelligent data platforms",
-      "Gain hands-on experience with OpenAI, LangChain, MCP, AI Agents & Azure AI",
-      "Work on 20+ enterprise-level projects covering ETL pipelines & Lakehouse architecture"
-    ],
-    entranceAnim: { scale: 0.95, opacity: 0 }
-  },
-  {
     id: "data-engineering-agentic-ai",
     badge: "🤖 Agentic AI Track",
     badgeColor: "bg-cyan-100 text-cyan-700 dark:bg-cyan-950/80 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800",
@@ -131,6 +109,28 @@ const coursesData = [
       "Autonomous AI Agents with LangGraph, CrewAI & AutoGen",
       "Model Context Protocol (MCP) & Tool-Use Pipelines",
       "Self-Healing ETL & Agentic Data Orchestration"
+    ],
+    entranceAnim: { scale: 0.95, opacity: 0 }
+  },
+  {
+    id: "de-genai",
+    badge: "🤖 Next-Gen AI Track",
+    badgeColor: "bg-pink-100 text-pink-700 dark:bg-pink-950/80 dark:text-pink-300 border-pink-200 dark:border-pink-800",
+    title: "Data Engineering with Gen AI",
+    desc: "Combine modern Data Engineering with Large Language Models, AI-powered automation, Retrieval-Augmented Generation (RAG), AI Data Pipelines, Vector Databases, Prompt Engineering, and Intelligent Analytics.",
+    image: "/dataengineeringwithgenai.jpeg",
+    url: "/data-engineering-with-genai-course-in-pune",
+    duration: "6 Months",
+    mode: "Offline & Online Mode",
+    level: "All Levels Welcome",
+    projects: "20+ Enterprise Projects",
+    placement: "100% Placement Support",
+    technologies: ["SQL", "Python", "Spark", "Databricks", "Airflow", "GCP", "Azure", "Gen AI", "OpenAI", "LangChain", "MCP", "AI Agents", "Vector Databases", "RAG"],
+    highlights: [
+      "Roadmap: SQL → Python → Spark → Databricks → Airflow → GCP → Azure → Gen AI",
+      "Build AI-powered data pipelines, enterprise copilots & intelligent data platforms",
+      "Gain hands-on experience with OpenAI, LangChain, MCP, AI Agents & Azure AI",
+      "Work on 20+ enterprise-level projects covering ETL pipelines & Lakehouse architecture"
     ],
     entranceAnim: { scale: 0.95, opacity: 0 }
   },
@@ -155,52 +155,6 @@ const coursesData = [
       "Agentic AI, LangGraph & Database-Connected Agent Systems"
     ],
     entranceAnim: { scale: 0.95, opacity: 0 }
-  },
-  {
-    id: "agentic-ai",
-    badge: "🤖 Autonomous AI",
-    badgeColor: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/80 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800",
-    title: "Agentic AI",
-    desc: "Agentic AI is a class of artificial intelligence systems that can perceive, reason, plan, and act autonomously to achieve specific goals with minimal human intervention.",
-    image: "/agenticai.jpeg",
-    url: "/agentic-ai-course-in-pune",
-    duration: "1 Month",
-    mode: "Offline & Online Mode",
-    level: "All Levels Welcome",
-    projects: "10+ Agentic AI Projects",
-    placement: "100% Placement Support",
-    technologies: ["LangChain", "LangGraph", "CrewAI", "AutoGen", "MCP", "FastAPI", "Docker", "PySpark", "Airflow", "Databricks"],
-    highlights: [
-      "Agentic AI Foundations & Tool-Using LLMs",
-      "Building AI Agents with LangGraph, CrewAI & AutoGen",
-      "Model Context Protocol (MCP) & Agent Orchestration",
-      "Production Agent Systems & FastAPI Deployment"
-    ],
-    entranceAnim: { scale: 0.95, opacity: 0 }
-  },
-  {
-    id: "gen ai",
-    badge: "✨ AI Innovation",
-    badgeColor: "bg-purple-100 text-purple-700 dark:bg-purple-950/80 dark:text-purple-300 border-purple-200 dark:border-purple-800",
-    title: "Gen AI",
-    desc: "Build intelligent AI applications using ChatGPT, OpenAI APIs, LangChain, CrewAI, Vector Databases, AI Agents, Prompt Engineering, and Retrieval-Augmented Generation (RAG).",
-    image: "/generativeai.jpeg",
-    url: "/generative-ai-course-in-pune",
-    duration: "1 Month",
-    mode: "Offline & Online",
-    level: "All Levels Welcome",
-    projects: "GenAI Capstone Projects",
-    placement: "Placement Assistance & Portfolio Support",
-    technologies: ["LLMs", "Prompt Engineering", "ChatGPT", "Claude AI", "Google Gemini", "RAG", "FAISS", "ChromaDB", "LangChain", "LlamaIndex", "AI Agents", "CrewAI", "MCP", "Function Calling", "AI Automation", "Enterprise AI Applications"],
-    highlights: [
-      "End-to-End Gen AI Learning Path",
-      "Build AI Agents with LangChain & CrewAI",
-      "ChatGPT, OpenAI APIs & Prompt Engineering Hands-on",
-      "RAG, Vector Databases & Enterprise AI Solutions",
-      "Develop Real-World GenAI Applications & Capstone Projects",
-      "Portfolio Development, Interview Preparation & Placement Support"
-    ],
-    entranceAnim: { x: 50, opacity: 0 }
   },
   {
     id: "basic-ai-ml",
@@ -271,6 +225,52 @@ const coursesData = [
       "MLOps, CI/CD & Production ML Pipelines",
       "Real-Time Claude AI Projects & Enterprise Use Cases",
       "Placement Assistance & Cloud Certification Guidance"
+    ],
+    entranceAnim: { scale: 0.95, opacity: 0 }
+  },
+  {
+    id: "gen ai",
+    badge: "✨ AI Innovation",
+    badgeColor: "bg-purple-100 text-purple-700 dark:bg-purple-950/80 dark:text-purple-300 border-purple-200 dark:border-purple-800",
+    title: "Gen AI",
+    desc: "Build intelligent AI applications using ChatGPT, OpenAI APIs, LangChain, CrewAI, Vector Databases, AI Agents, Prompt Engineering, and Retrieval-Augmented Generation (RAG).",
+    image: "/generativeai.jpeg",
+    url: "/generative-ai-course-in-pune",
+    duration: "1 Month",
+    mode: "Offline & Online",
+    level: "All Levels Welcome",
+    projects: "GenAI Capstone Projects",
+    placement: "Placement Assistance & Portfolio Support",
+    technologies: ["LLMs", "Prompt Engineering", "ChatGPT", "Claude AI", "Google Gemini", "RAG", "FAISS", "ChromaDB", "LangChain", "LlamaIndex", "AI Agents", "CrewAI", "MCP", "Function Calling", "AI Automation", "Enterprise AI Applications"],
+    highlights: [
+      "End-to-End Gen AI Learning Path",
+      "Build AI Agents with LangChain & CrewAI",
+      "ChatGPT, OpenAI APIs & Prompt Engineering Hands-on",
+      "RAG, Vector Databases & Enterprise AI Solutions",
+      "Develop Real-World GenAI Applications & Capstone Projects",
+      "Portfolio Development, Interview Preparation & Placement Support"
+    ],
+    entranceAnim: { x: 50, opacity: 0 }
+  },
+  {
+    id: "agentic-ai",
+    badge: "🤖 Autonomous AI",
+    badgeColor: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/80 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800",
+    title: "Agentic AI",
+    desc: "Agentic AI is a class of artificial intelligence systems that can perceive, reason, plan, and act autonomously to achieve specific goals with minimal human intervention.",
+    image: "/agenticai.jpeg",
+    url: "/agentic-ai-course-in-pune",
+    duration: "1 Month",
+    mode: "Offline & Online Mode",
+    level: "All Levels Welcome",
+    projects: "10+ Agentic AI Projects",
+    placement: "100% Placement Support",
+    technologies: ["LangChain", "LangGraph", "CrewAI", "AutoGen", "MCP", "FastAPI", "Docker", "PySpark", "Airflow", "Databricks"],
+    highlights: [
+      "Agentic AI Foundations & Tool-Using LLMs",
+      "Building AI Agents with LangGraph, CrewAI & AutoGen",
+      "Model Context Protocol (MCP) & Agent Orchestration",
+      "Production Agent Systems & FastAPI Deployment"
     ],
     entranceAnim: { scale: 0.95, opacity: 0 }
   }
