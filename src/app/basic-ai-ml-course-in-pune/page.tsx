@@ -208,7 +208,7 @@ export default function BasicAIMLCoursePage() {
       <main className="flex-grow pt-0">
 
         {/* HERO SECTION */}
-        <section className="relative py-6 sm:py-10 lg:py-14 bg-gradient-to-b from-[#F5F3FF] via-[#FAFAFC] to-white dark:from-[#0B0F19] dark:via-[#111827] dark:to-[#0B0F19] border-b border-purple-100/80 dark:border-slate-800/80 overflow-hidden flex items-center min-h-[auto] lg:h-[calc(100vh-80px)]">
+        <section className="relative py-6 sm:py-10 lg:py-14 bg-gradient-to-b from-[#F5F3FF] via-[#FAFAFC] to-white dark:from-[#0B0F19] dark:via-[#111827] dark:to-[#0B0F19] border-b border-purple-100/80 dark:border-slate-800/80 overflow-hidden flex items-center min-h-[auto] lg:min-h-[calc(100vh-80px)]">
           <motion.div
             animate={{ scale: [1, 1.2, 1], opacity: [0.15, 0.25, 0.15] }}
             transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
@@ -628,11 +628,14 @@ export default function BasicAIMLCoursePage() {
             <div className="relative">
               <div className="max-h-[230px] sm:max-h-[290px] overflow-y-auto pr-1.5 scrollbar-thin scrollbar-thumb-purple-500/60 scrollbar-track-slate-100 dark:scrollbar-track-slate-800/50 rounded-2xl p-1">
                 <div className="grid grid-cols-3 sm:grid-cols-3 lg:grid-cols-6 gap-2 sm:gap-4">
-                  {filteredTech.map((item) => (
+                  {filteredTech.map((item, idx) => {
+                    const isLastFillingRow =
+                      filteredTech.length % 6 === 5 && idx === filteredTech.length - 1;
+                    return (
                     <motion.div
                       key={item.name}
                       whileHover={{ scale: 1.03 }}
-                      className="p-2.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-xs text-center sm:text-left overflow-hidden"
+                      className={`p-2.5 sm:p-4 rounded-xl sm:rounded-2xl bg-slate-50 dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-xs text-center sm:text-left overflow-hidden ${isLastFillingRow ? "lg:col-span-2" : ""}`}
                     >
                       <span className="text-[9px] sm:text-xs font-bold text-purple-600 dark:text-purple-400 block truncate">
                         {item.category}
@@ -646,7 +649,8 @@ export default function BasicAIMLCoursePage() {
                         </span>
                       )}
                     </motion.div>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
 
@@ -671,10 +675,15 @@ export default function BasicAIMLCoursePage() {
               </h2>
             </div>
 
-            {/* REQUIREMENT 6: ADD SCROLL BAR FOR DISPLAY THIS PROJECT ON MOBILE */}
-            <div className="flex overflow-x-auto snap-x snap-mandatory gap-3.5 sm:gap-8 pb-4 scrollbar-thin scrollbar-thumb-purple-500/50 md:grid md:grid-cols-3">
-              {capstoneProjects.map((p) => (
-                <div key={p.id} className="min-w-[260px] sm:min-w-[320px] md:min-w-0 flex-1 snap-center bg-slate-50 dark:bg-slate-900 p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-md space-y-3 flex flex-col justify-between">
+            {/* Balanced layout: 3 cards on row 1, 2 equal full-width cards on row 2 on md+ (horizontal scroll on mobile) */}
+            <div className="flex overflow-x-auto snap-x snap-mandatory gap-3.5 sm:gap-6 lg:gap-8 pb-4 scrollbar-thin scrollbar-thumb-purple-500/50 md:grid md:grid-cols-6 md:overflow-visible md:pb-0">
+              {capstoneProjects.map((p, idx) => {
+                const spanClass =
+                  capstoneProjects.length === 5 && idx >= 3
+                    ? "md:col-span-3"
+                    : "md:col-span-2";
+                return (
+                <div key={p.id} className={`min-w-[260px] sm:min-w-[320px] md:min-w-0 flex-1 snap-center bg-slate-50 dark:bg-slate-900 p-4 sm:p-7 rounded-2xl sm:rounded-3xl border border-slate-200/80 dark:border-slate-800 shadow-md space-y-3 flex flex-col justify-between ${spanClass}`}>
                   <div className="space-y-2">
                     <span className="px-2.5 py-0.5 rounded-full text-[9px] sm:text-[11px] font-extrabold bg-purple-100 dark:bg-purple-950 text-[#7C3AED] dark:text-purple-300">
                       {p.tag}
@@ -702,7 +711,8 @@ export default function BasicAIMLCoursePage() {
                     </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
 
           </div>
