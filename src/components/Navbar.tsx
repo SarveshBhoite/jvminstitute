@@ -268,7 +268,7 @@ export default function Navbar() {
                       </div>
                       <div className="min-w-0 flex-1">
                         <span className="text-xs font-extrabold leading-snug text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
-                          Generative AI Specialization
+                          Gen AI Specialization
                         </span>
                         <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">ChatGPT, LangChain, RAG & CrewAI</p>
                       </div>
