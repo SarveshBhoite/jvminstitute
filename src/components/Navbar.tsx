@@ -175,6 +175,63 @@ export default function Navbar() {
                         </div>
                       </Link>
 
+                      {/* Data Engineering with Agentic AI */}
+                      <Link 
+                        href="/data-engineering-with-agentic-ai-course-in-pune" 
+                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                      >
+                        <div className="p-2.5 rounded-xl bg-cyan-100 dark:bg-cyan-950/60 text-cyan-700 dark:text-cyan-300 shrink-0 mt-0.5">
+                          <Sparkles className="w-4 h-4 text-cyan-700 dark:text-cyan-400" />
+                        </div>
+                        <div>
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                              Data Engineering with Agentic AI
+                            </span>
+                            <span className="text-[9px] bg-cyan-600 text-white px-1.5 py-0.2 rounded font-extrabold">Trending</span>
+                          </div>
+                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & PySpark</p>
+                        </div>
+                      </Link>
+
+                      {/* AI Engineering */}
+                      <Link 
+                        href="/ai-engineering-course-in-pune" 
+                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                      >
+                        <div className="p-2.5 rounded-xl bg-violet-100 dark:bg-violet-950/60 text-violet-700 dark:text-violet-300 shrink-0 mt-0.5">
+                          <Sparkles className="w-4 h-4 text-violet-700 dark:text-violet-400" />
+                        </div>
+                        <div>
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                              AI Engineering
+                            </span>
+                            <span className="text-[9px] bg-violet-600 text-white px-1.5 py-0.2 rounded font-extrabold">New</span>
+                          </div>
+                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LLMs, Claude AI, RAG & AI Agents</p>
+                        </div>
+                      </Link>
+
+                      {/* Agentic AI */}
+                      <Link 
+                        href="/agentic-ai-course-in-pune" 
+                        className="flex items-start gap-3 p-2.5 rounded-2xl hover:bg-purple-50 dark:hover:bg-slate-800/80 transition-all group border border-transparent hover:border-purple-100 dark:hover:border-slate-700"
+                      >
+                        <div className="p-2.5 rounded-xl bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 shrink-0 mt-0.5">
+                          <Sparkles className="w-4 h-4 text-emerald-700 dark:text-emerald-400" />
+                        </div>
+                        <div>
+                          <div className="flex items-center gap-1.5">
+                            <span className="text-xs font-extrabold text-slate-900 dark:text-slate-100 group-hover:text-[#1E2B88] dark:group-hover:text-purple-300">
+                              Agentic AI
+                            </span>
+                            <span className="text-[9px] bg-emerald-600 text-white px-1.5 py-0.2 rounded font-extrabold">Autonomous</span>
+                          </div>
+                          <p className="text-[11px] text-slate-500 dark:text-slate-400 line-clamp-1 mt-0.5">LangGraph, CrewAI, MCP & Agents</p>
+                        </div>
+                      </Link>
+
                       {/* 3. Basic AI & ML */}
                       <Link 
                         href="/basic-ai-ml-course-in-pune" 

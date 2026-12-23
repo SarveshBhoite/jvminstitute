@@ -113,6 +113,72 @@ const coursesData = [
     entranceAnim: { scale: 0.95, opacity: 0 }
   },
   {
+    id: "data-engineering-agentic-ai",
+    badge: "🤖 Agentic AI Track",
+    badgeColor: "bg-cyan-100 text-cyan-700 dark:bg-cyan-950/80 dark:text-cyan-300 border-cyan-200 dark:border-cyan-800",
+    title: "Data Engineering with Agentic AI",
+    desc: "Build autonomous, self-healing data pipelines and multi-agent workflows by combining modern Data Engineering (SQL, Python, Spark, Airflow, Databricks) with Agentic AI frameworks, MCP, and tool-using LLM agents.",
+    image: "/images/ai-agent-logo.png",
+    url: "/data-engineering-with-agentic-ai-course-in-pune",
+    duration: "6 Months",
+    mode: "Offline & Online Mode",
+    level: "All Levels Welcome",
+    projects: "20+ Enterprise Projects",
+    placement: "100% Placement Support",
+    technologies: ["SQL", "Python", "PySpark", "Airflow", "Databricks", "AWS", "Azure", "GCP", "LangChain", "LangGraph", "CrewAI", "AutoGen", "MCP", "FastAPI", "Docker"],
+    highlights: [
+      "SQL, Python, PySpark, Airflow & Databricks",
+      "Autonomous AI Agents with LangGraph, CrewAI & AutoGen",
+      "Model Context Protocol (MCP) & Tool-Use Pipelines",
+      "Self-Healing ETL & Agentic Data Orchestration"
+    ],
+    entranceAnim: { scale: 0.95, opacity: 0 }
+  },
+  {
+    id: "ai-engineering",
+    badge: "🚀 New Specialization",
+    badgeColor: "bg-violet-100 text-violet-700 dark:bg-violet-950/80 dark:text-violet-300 border-violet-200 dark:border-violet-800",
+    title: "AI Engineering",
+    desc: "AI, ML, Generative AI, Claude AI & Agentic AI — From Python and Machine Learning to Deep Learning, LLMs, Claude AI, RAG and AI agents. Learn to build with AI, not just use it.",
+    image: "/images/ai-agent-logo.png",
+    url: "/ai-engineering-course-in-pune",
+    duration: "6 Months",
+    mode: "Offline & Online Mode",
+    level: "All Levels Welcome",
+    projects: "15+ AI Capstone Projects",
+    placement: "100% Placement Support",
+    technologies: ["Python", "Machine Learning", "Deep Learning", "TensorFlow", "Keras", "Claude AI", "MCP", "LLMs", "LangChain", "LangGraph", "RAG", "Vector DBs", "FastAPI", "Docker"],
+    highlights: [
+      "AI & ML Basic to Advanced Deep Learning & MLOps",
+      "Claude AI, Prompt Engineering, Claude Code & MCP",
+      "Generative AI, LangChain, Vector DBs & Production RAG",
+      "Agentic AI, LangGraph & Database-Connected Agent Systems"
+    ],
+    entranceAnim: { scale: 0.95, opacity: 0 }
+  },
+  {
+    id: "agentic-ai",
+    badge: "🤖 Autonomous AI",
+    badgeColor: "bg-emerald-100 text-emerald-700 dark:bg-emerald-950/80 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800",
+    title: "Agentic AI",
+    desc: "Agentic AI is a class of artificial intelligence systems that can perceive, reason, plan, and act autonomously to achieve specific goals with minimal human intervention.",
+    image: "/images/ai-agent-logo.png",
+    url: "/agentic-ai-course-in-pune",
+    duration: "1 Month",
+    mode: "Offline & Online Mode",
+    level: "All Levels Welcome",
+    projects: "10+ Agentic AI Projects",
+    placement: "100% Placement Support",
+    technologies: ["LangChain", "LangGraph", "CrewAI", "AutoGen", "MCP", "FastAPI", "Docker", "PySpark", "Airflow", "Databricks"],
+    highlights: [
+      "Agentic AI Foundations & Tool-Using LLMs",
+      "Building AI Agents with LangGraph, CrewAI & AutoGen",
+      "Model Context Protocol (MCP) & Agent Orchestration",
+      "Production Agent Systems & FastAPI Deployment"
+    ],
+    entranceAnim: { scale: 0.95, opacity: 0 }
+  },
+  {
     id: "gen ai",
     badge: "✨ AI Innovation",
     badgeColor: "bg-purple-100 text-purple-700 dark:bg-purple-950/80 dark:text-purple-300 border-purple-200 dark:border-purple-800",

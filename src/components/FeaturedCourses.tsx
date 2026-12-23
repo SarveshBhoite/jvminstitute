@@ -177,6 +177,26 @@ const coursesData = [
     ],
     glowClass: "hover:border-violet-500 hover:shadow-[0_0_35px_rgba(139,92,246,0.35)] dark:hover:shadow-[0_0_40px_rgba(167,139,250,0.4)]",
   },
+  {
+    id: "agentic-ai",
+    slug: "agentic-ai-course-in-pune",
+    title: "Agentic AI",
+    badge: "Autonomous AI",
+    description: "Master Agentic AI foundations, building autonomous AI agents, LangGraph, CrewAI, AutoGen, MCP, agent orchestration & control, and production agent systems.",
+    duration: "1 Month",
+    mode: "Offline & Online",
+    icon: AgenticAiIcon,
+    isTopRanked: false,
+    highlights: [
+      "Agentic AI Foundations & Tool-Using LLMs",
+      "Building AI Agents with LangGraph, CrewAI & AutoGen",
+      "Agent Orchestration, Memory & Control Loops",
+      "Model Context Protocol (MCP) & Database-Connected Agents",
+      "Production Agent Systems, Evaluation & FastAPI Deployment",
+      "Real-World Multi-Agent Capstone Projects",
+    ],
+    glowClass: "hover:border-emerald-500 hover:shadow-[0_0_35px_rgba(16,185,129,0.35)] dark:hover:shadow-[0_0_40px_rgba(52,211,153,0.4)]",
+  },
 ];
 
 

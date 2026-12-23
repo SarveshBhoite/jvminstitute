@@ -67,7 +67,7 @@ export default function LMSPage() {
         <section className="w-full relative overflow-hidden bg-gradient-to-r from-[#FAF5FF] via-[#F3E8FF] to-[#FDF2F8] dark:from-[#0F172A] dark:via-[#1E1B4B] dark:to-[#2A0E35] min-h-auto lg:min-h-[50vh] pt-6 sm:pt-8 lg:pt-0 pb-0 flex items-end">
           {/* Main Hero Inner Layout */}
           <div className="relative w-full max-w-[1440px] mx-auto h-full flex flex-col lg:flex-row items-end justify-between">
-            
+
             {/* Background Decorative Rings (Hidden/Subtle on small mobile, visible on tablet & desktop) */}
             <div className="absolute right-0 top-1/2 -translate-y-1/2 w-[280px] sm:w-[450px] lg:w-[600px] h-[280px] sm:h-[450px] lg:h-[600px] pointer-events-none opacity-20 sm:opacity-30">
               <div className="absolute inset-0 rounded-full border border-[#1E2B88]/20 dark:border-purple-300/20"></div>
@@ -80,14 +80,14 @@ export default function LMSPage() {
             <div className="absolute right-[0%] sm:right-[1%] bottom-[-5%] sm:bottom-[-16%] w-[110px] sm:w-[160px] lg:w-[220px] h-[110px] sm:h-[160px] lg:h-[220px] rounded-full bg-gradient-to-br from-[#7C248C] to-[#E01E6A] opacity-80 sm:opacity-85 pointer-events-none"></div>
 
             {/* Banner Main Grid Layout */}
-            <div className="relative z-10 w-full h-full grid grid-cols-1 lg:grid-cols-12 items-end px-3 sm:px-8 lg:px-14 pt-2 sm:pt-4 pb-0 gap-5 sm:gap-8">
-              
+            <div className="relative z-10 w-full h-full flex flex-col lg:flex-row items-center lg:items-end justify-between px-3 sm:px-8 lg:px-10 xl:px-12 pt-2 sm:pt-4 pb-0 gap-5 sm:gap-8 lg:gap-6">
+
               {/* LEFT SIDE – LMS BRANDING (Stadium Pill Container) */}
-              <div className="lg:col-span-6 flex flex-col justify-center items-center lg:items-start text-center lg:text-left self-center py-2 sm:py-4 w-full">
-                
+              <div className="w-full lg:w-[44%] xl:w-full xl:max-w-xl lg:shrink-0 flex flex-col justify-center items-center lg:items-start text-center lg:text-left self-center py-2 sm:py-4">
+
                 {/* Stadium/Capsule Container (Compact layout on mobile, stadium pill on sm+) */}
                 <div className="w-full max-w-xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-2xl sm:rounded-r-full sm:rounded-l-3xl p-4 sm:p-5 md:p-7 shadow-md flex items-center gap-3.5 sm:gap-6 hover:border-[#7C248C] transition-colors duration-300 border border-purple-100/60 dark:border-purple-900/40">
-                  
+
                   {/* Education / LMS Logo Icon Container */}
                   <div className="w-12 h-12 sm:w-16 sm:h-16 lg:w-20 lg:h-20 rounded-xl sm:rounded-2xl shrink-0 flex items-center justify-center overflow-hidden p-1 bg-white shadow-xs border border-slate-100">
                     <Image
@@ -136,17 +136,16 @@ export default function LMSPage() {
               </div>
 
               {/* RIGHT SIDE – CELEBRATING STUDENTS IMAGE (OPTIMIZED MOBILE & DESKTOP ALIGNMENT) */}
-              <div className="lg:col-span-6 relative w-full flex items-end justify-center lg:justify-end mb-0 pb-0 min-h-[190px] sm:min-h-[280px] lg:min-h-[400px]">
-                <div className="relative w-full max-w-sm sm:max-w-lg lg:max-w-2xl h-[190px] sm:h-[280px] lg:h-[400px] flex items-end justify-center lg:justify-end mb-0 pb-0">
-                  <Image
-                    src="/lms.png"
-                    alt="JVM LMS Celebrating Students and Teachers"
-                    width={800}
-                    height={533}
-                    className="w-auto h-full max-h-[190px] sm:max-h-[280px] lg:max-h-[400px] object-contain object-bottom drop-shadow-xl mix-blend-multiply dark:mix-blend-normal transition-transform duration-500 hover:scale-[1.01]"
-                    priority
-                  />
-                </div>
+              <div className="relative w-full lg:flex-1 min-w-0 flex items-end justify-center lg:justify-end mb-0 pb-0 pt-2 lg:pt-4 lg:-mr-6 xl:-mr-12">
+                <Image
+                  src="/lms.png"
+                  alt="JVM LMS Celebrating Students and Teachers"
+                  width={1381}
+                  height={870}
+                  sizes="(max-width: 640px) 100vw, (max-width: 1024px) 90vw, 820px"
+                  className="w-full h-auto max-w-[420px] sm:max-w-[560px] md:max-w-[620px] lg:max-w-none max-h-[300px] sm:max-h-[380px] md:max-h-[420px] lg:max-h-[460px] xl:max-h-[510px] object-contain object-bottom lg:object-right-bottom origin-bottom drop-shadow-xl transition-transform duration-500 hover:scale-[1.01]"
+                  priority
+                />
               </div>
 
             </div>
@@ -160,10 +159,10 @@ export default function LMSPage() {
         <section className="w-full relative bg-gradient-to-r from-[#FAF5FF] via-[#F3E8FF] to-[#FDF2F8] dark:from-[#0F172A] dark:via-[#1E1B4B] dark:to-[#2A0E35] py-12 sm:py-16 lg:py-24 border-b border-purple-100 dark:border-purple-950 transition-colors">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-16">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
-              
+
               {/* Left Column – Detailed Content */}
               <div className="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left">
-                
+
                 {/* Main Heading */}
                 <div className="space-y-1.5 sm:space-y-2">
                   <h2 className="text-2xl sm:text-4xl lg:text-5xl font-black font-heading text-slate-900 dark:text-white tracking-tight leading-[1.2]">
@@ -200,7 +199,7 @@ export default function LMSPage() {
               {/* Right Column – Technology Laptop Visual */}
               <div className="lg:col-span-5 flex justify-center lg:justify-end relative pt-4 lg:pt-0">
                 <div className="relative w-full max-w-md sm:max-w-lg lg:max-w-xl aspect-[16/10] group flex items-center justify-center">
-                  
+
                   {/* Subtle Background Glow Accent */}
                   <div className="absolute -inset-4 bg-gradient-to-r from-blue-500/10 via-purple-500/10 to-pink-500/10 rounded-3xl blur-2xl group-hover:scale-105 transition-transform duration-700 pointer-events-none"></div>
 
@@ -239,11 +238,10 @@ export default function LMSPage() {
               <div className="inline-flex p-1.5 bg-slate-200/80 dark:bg-slate-800/80 rounded-2xl border border-slate-300/60 dark:border-slate-700 shadow-md">
                 <button
                   onClick={() => setActiveRoleTab("student")}
-                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${
-                    activeRoleTab === "student"
-                      ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
-                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-                  }`}
+                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${activeRoleTab === "student"
+                    ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
+                    : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                    }`}
                 >
                   <GraduationCap className="w-4 h-4" />
                   <span>Student Learning Features</span>
@@ -251,11 +249,10 @@ export default function LMSPage() {
 
                 <button
                   onClick={() => setActiveRoleTab("trainer")}
-                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${
-                    activeRoleTab === "trainer"
-                      ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
-                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-                  }`}
+                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${activeRoleTab === "trainer"
+                    ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
+                    : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                    }`}
                 >
                   <Users className="w-4 h-4" />
                   <span>Trainer & Course Mgmt</span>
@@ -263,11 +260,10 @@ export default function LMSPage() {
 
                 <button
                   onClick={() => setActiveRoleTab("admin")}
-                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${
-                    activeRoleTab === "admin"
-                      ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
-                      : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
-                  }`}
+                  className={`flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-xs sm:text-sm transition-all duration-300 cursor-pointer ${activeRoleTab === "admin"
+                    ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] text-white shadow-lg scale-[1.02]"
+                    : "text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white"
+                    }`}
                 >
                   <ShieldCheck className="w-4 h-4" />
 
@@ -414,7 +410,7 @@ export default function LMSPage() {
            ========================================== */}
         <section className="py-16 sm:py-20 bg-slate-100/70 dark:bg-[#0F172A]/50 border-y border-slate-200/80 dark:border-slate-800">
           <div className="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
-            
+
             <div className="text-center max-w-3xl mx-auto space-y-3 mb-14">
               <span className="text-xs font-extrabold uppercase tracking-widest text-[#E01E6A] dark:text-pink-400 bg-pink-100 dark:bg-pink-950/60 px-3.5 py-1 rounded-full border border-pink-200 dark:border-pink-800">
                 Complete LMS Capability
@@ -428,7 +424,7 @@ export default function LMSPage() {
             </div>
 
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              
+
               {/* Feature 1: Courses & Documents */}
               <FeatureCard
                 icon={BookOpen}
@@ -490,7 +486,7 @@ export default function LMSPage() {
             <div className="ambient-glow w-96 h-96 bg-[#E01E6A] top-[-100px] right-[-100px] opacity-30 pointer-events-none"></div>
 
             <div className="grid lg:grid-cols-12 gap-8 items-center relative z-10">
-              
+
               <div className="lg:col-span-7 space-y-6">
                 <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/10 text-pink-300 border border-white/20 text-xs font-bold uppercase tracking-wider">
                   <ShieldAlert className="w-3.5 h-3.5" /> High Security & Privacy
@@ -618,7 +614,7 @@ export default function LMSPage() {
   );
 }
 
-{/* Helper Sub-Component for Role Cards with Dynamic Animations */}
+{/* Helper Sub-Component for Role Cards with Dynamic Animations */ }
 function RoleCard({
   icon: Icon,
   iconBg,
@@ -634,12 +630,12 @@ function RoleCard({
 }) {
   return (
     <div className="relative group rounded-3xl p-[1px] bg-gradient-to-b from-slate-200/80 via-purple-100/30 to-slate-200/80 dark:from-slate-700/80 dark:via-purple-900/40 dark:to-slate-800/80 hover:from-[#1E2B88] hover:via-[#7C248C] hover:to-[#E01E6A] transition-all duration-500 shadow-lg hover:shadow-2xl hover:-translate-y-2">
-      
+
       {/* Background Ambient Glow on Hover */}
       <div className="absolute -inset-0.5 bg-gradient-to-r from-[#1E2B88] via-[#7C248C] to-[#E01E6A] rounded-3xl blur-md opacity-0 group-hover:opacity-30 transition duration-500 pointer-events-none"></div>
 
       <div className="relative h-full bg-white dark:bg-[#0F172A] rounded-[23px] p-6 sm:p-7 flex flex-col justify-between overflow-hidden">
-        
+
         {/* Subtle Decorative Shimmer Accent in Corner */}
         <div className="absolute -top-12 -right-12 w-24 h-24 bg-gradient-to-br from-purple-500/10 to-pink-500/10 rounded-full blur-xl group-hover:scale-150 transition-transform duration-700 pointer-events-none"></div>
 
@@ -688,7 +684,7 @@ function RoleCard({
   );
 }
 
-{/* Helper Sub-Component for Bento Feature Cards with Animated Hover Effects */}
+{/* Helper Sub-Component for Bento Feature Cards with Animated Hover Effects */ }
 function FeatureCard({
   icon: Icon,
   iconColor,
@@ -703,7 +699,7 @@ function FeatureCard({
   return (
     <div className="relative group rounded-3xl p-[1px] bg-slate-200/80 dark:bg-slate-800/80 hover:bg-gradient-to-r hover:from-purple-500 hover:to-pink-500 transition-all duration-500 shadow-xs hover:shadow-xl hover:-translate-y-1.5">
       <div className="relative h-full bg-white dark:bg-[#0F172A] rounded-[23px] p-6 space-y-4 overflow-hidden">
-        
+
         {/* Top Floating Glow Pill */}
         <div className="flex items-center justify-between">
           <div className="p-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800/90 w-fit transition-all duration-500 group-hover:scale-110 group-hover:bg-purple-50 dark:group-hover:bg-purple-950/60 shadow-sm">
