@@ -741,7 +741,7 @@ export default function AdminPage() {
                   type="email" 
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="infojvminstitute@gmail.com"
+                  placeholder="admin@example.com"
                   required
                   className="w-full pl-10 pr-4 py-3 bg-slate-50 border border-slate-200 rounded-xl text-sm font-medium focus:outline-none focus:ring-2 focus:ring-purple-500 text-slate-900 transition-all"
                 />
@@ -783,12 +783,6 @@ export default function AdminPage() {
               )}
             </button>
           </form>
-
-          <div className="pt-2 border-t border-slate-100 text-center">
-            <p className="text-[11px] text-slate-400">
-              Admin Login: <code className="text-purple-600 font-mono font-bold">infojvminstitute@gmail.com</code> | Pass: <code className="text-purple-600 font-mono font-bold">Jvm123</code>
-            </p>
-          </div>
 
         </div>
       </div>
