@@ -209,7 +209,7 @@ const LineSidebar = ({
             {showMarker && (
               <span
                 aria-hidden="true"
-                className="absolute left-[calc(-1*var(--marker-length)-var(--marker-gap))] top-1/2 h-px w-[length:var(--marker-length)] origin-left [background-color:color-mix(in_srgb,var(--accent-color)_calc(var(--effect,0)*100%),var(--marker-color))] [transform:translateY(-50%)_scaleX(calc(0.7+var(--effect,0)*0.5))] group-hover:scale-x-[1.8] group-hover:bg-purple-600 transition-all duration-300"
+                className="absolute left-[calc(-1*var(--marker-length)-var(--marker-gap))] top-1/2 h-px w-[var(--marker-length)] origin-left [background-color:color-mix(in_srgb,var(--accent-color)_calc(var(--effect,0)*100%),var(--marker-color))] [transform:translateY(-50%)_scaleX(calc(0.7+var(--effect,0)*0.5))] group-hover:scale-x-[1.8] group-hover:bg-purple-600 transition-all duration-300"
               />
             )}
             <span className="relative inline-flex items-baseline leading-[1.2] font-semibold [color:color-mix(in_srgb,var(--accent-color)_calc(var(--effect,0)*100%),var(--text-color))] [font-size:var(--font-size)] [transform:translateX(calc(var(--effect,0)*var(--max-shift)))] transition-all duration-300 ease-out group-hover:translate-x-4 group-hover:text-purple-600 dark:group-hover:text-purple-400 group-hover:font-extrabold">
