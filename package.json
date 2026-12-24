@@ -10,6 +10,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    
     "@gsap/react": "^2.1.2",
     "@prisma/adapter-pg": "^6.4.0",
     "@prisma/client": "^6.4.0",
