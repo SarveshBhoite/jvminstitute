@@ -86,6 +86,23 @@ export default function AdminPage() {
 
   // Leads & Form Submissions state
   const [leads, setLeads] = useState<any[]>([]);
+  const [leadDateFrom, setLeadDateFrom] = useState<string>("");
+  const [leadDateTo, setLeadDateTo] = useState<string>("");
+
+  const filteredLeads = leads.filter((l) => {
+    if (!leadDateFrom && !leadDateTo) return true;
+    const created = new Date(l.createdAt);
+    if (isNaN(created.getTime())) return false;
+    if (leadDateFrom) {
+      const from = new Date(`${leadDateFrom}T00:00:00`);
+      if (created < from) return false;
+    }
+    if (leadDateTo) {
+      const to = new Date(`${leadDateTo}T23:59:59.999`);
+      if (created > to) return false;
+    }
+    return true;
+  });
 
   // Course Purchases / Unlocks state
   const [courseUnlocks, setCourseUnlocks] = useState<any[]>([]);
@@ -2156,13 +2173,52 @@ export default function AdminPage() {
                 </p>
               </div>
 
-              <button
-                onClick={fetchLeads}
-                className="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs flex items-center gap-1.5 cursor-pointer"
-              >
-                <span>Refresh Leads</span>
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                <div className="flex items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5">
+                  <span className="text-[11px] font-bold text-slate-500">From</span>
+                  <input
+                    type="date"
+                    value={leadDateFrom}
+                    onChange={(e) => setLeadDateFrom(e.target.value)}
+                    className="bg-transparent text-xs font-semibold text-slate-800 focus:outline-none cursor-pointer"
+                  />
+                </div>
+                <div className="flex items-center gap-1.5 bg-slate-50 border border-slate-200 rounded-xl px-2.5 py-1.5">
+                  <span className="text-[11px] font-bold text-slate-500">To</span>
+                  <input
+                    type="date"
+                    value={leadDateTo}
+                    onChange={(e) => setLeadDateTo(e.target.value)}
+                    className="bg-transparent text-xs font-semibold text-slate-800 focus:outline-none cursor-pointer"
+                  />
+                </div>
+                {(leadDateFrom || leadDateTo) && (
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setLeadDateFrom("");
+                      setLeadDateTo("");
+                    }}
+                    className="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-700 font-bold text-xs cursor-pointer transition-colors"
+                  >
+                    Clear
+                  </button>
+                )}
+                <button
+                  onClick={fetchLeads}
+                  className="px-4 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs flex items-center gap-1.5 cursor-pointer"
+                >
+                  <span>Refresh Leads</span>
+                </button>
+              </div>
             </div>
+
+            {(leadDateFrom || leadDateTo) && (
+              <div className="text-xs font-semibold text-slate-500">
+                Showing <span className="font-extrabold text-slate-900">{filteredLeads.length}</span> of{" "}
+                <span className="font-extrabold text-slate-900">{leads.length}</span> enquiries
+              </div>
+            )}
 
             <div className="overflow-x-auto">
               <table className="w-full text-left text-xs text-slate-700">
@@ -2176,14 +2232,16 @@ export default function AdminPage() {
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
-                  {leads.length === 0 ? (
+                  {filteredLeads.length === 0 ? (
                     <tr>
                       <td colSpan={5} className="p-8 text-center text-slate-500 font-medium">
-                        No form enquiries received yet. Submissions from website forms will automatically appear here!
+                        {leads.length === 0
+                          ? "No form enquiries received yet. Submissions from website forms will automatically appear here!"
+                          : "No enquiries found for the selected date range."}
                       </td>
                     </tr>
                   ) : (
-                    leads.map((l) => (
+                    filteredLeads.map((l) => (
                       <tr key={l.id} className="hover:bg-slate-50 transition-colors">
                         <td className="p-3.5 font-bold text-slate-900">
                           {l.name}
