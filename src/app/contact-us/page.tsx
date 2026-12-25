@@ -627,7 +627,7 @@ export default function ContactUsPage() {
                             <option value="Basic AI & ML">Basic AI &amp; ML</option>
                             <option value="Advanced AI & Machine Learning">Advanced AI &amp; ML</option>
                             <option value="Claude AI">Claude AI</option>
-                            <option value="Gen AI">Generative AI</option>
+                            <option value="Gen AI">Gen AI</option>
                             <option value="Agentic AI">Agentic AI</option>
                           </select>
                           <ChevronDown className="w-4 h-4 text-slate-400 absolute right-4 top-1/2 transform -translate-y-1/2 pointer-events-none" />

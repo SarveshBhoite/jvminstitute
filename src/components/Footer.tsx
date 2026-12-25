@@ -177,7 +177,7 @@ export default function Footer() {
               </li>
               <li>
                 <Link href="/generative-ai-course-in-pune" className="hover:text-white transition-colors">
-                  Generative AI Specialization
+                  Gen AI
                 </Link>
               </li>
               <li>
