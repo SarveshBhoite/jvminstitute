@@ -28,7 +28,8 @@ import {
 
   Sun,
   Moon,
-  Laptop
+  Laptop,
+  Briefcase
 } from "lucide-react";
 
 export default function Navbar() {
@@ -92,11 +93,11 @@ export default function Navbar() {
           </Link>
 
           {/* Desktop Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-1 bg-slate-100/90 dark:bg-slate-800/80 p-1.5 rounded-full border border-slate-200/70 dark:border-slate-700/60">
+          <nav className="hidden lg:flex items-center gap-0.5 2xl:gap-1 bg-slate-100/90 dark:bg-slate-800/80 p-1 2xl:p-1.5 rounded-full border border-slate-200/70 dark:border-slate-700/60">
             {/* Active Pill: Home */}
             <Link 
               href="/" 
-              className={`px-4 py-2 text-sm font-bold rounded-full transition-all whitespace-nowrap ${
+              className={`px-2.5 xl:px-3 2xl:px-4 py-2 text-xs 2xl:text-sm font-bold rounded-full transition-all whitespace-nowrap ${
                 pathname === "/" 
                   ? "bg-gradient-to-r from-[#1E2B88] to-[#7C248C] dark:from-[#4F46E5] dark:to-[#9333EA] text-white shadow-sm" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
@@ -112,7 +113,7 @@ export default function Navbar() {
               onMouseLeave={() => setCoursesDropdownOpen(false)}
             >
               <button 
-                className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
+                className={`px-2.5 xl:px-3 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
                   pathname.includes("/courses") || 
                   pathname === "/data-engineering-course-in-pune" ||
                   pathname === "/our-courses"
@@ -313,43 +314,67 @@ export default function Navbar() {
             {/* Placements */}
             <Link 
               href="/placements" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
                 pathname === "/placements" 
                   ? "bg-white dark:bg-slate-700 text-emerald-700 dark:text-emerald-300 shadow-xs font-bold" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
               }`}
             >
-              <GraduationCap className="w-4 h-4 text-emerald-600 dark:text-emerald-400" /> Placements
+              <GraduationCap className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-emerald-600 dark:text-emerald-400" /> Placements
             </Link>
 
-            {/* Refer & Earn */}
+            {/* LMS Portal */}
             <Link 
-              href="/refer-and-earn" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
-                pathname === "/refer-and-earn" 
-                  ? "bg-white dark:bg-slate-700 text-amber-600 dark:text-amber-300 shadow-xs font-bold" 
+              href="/lms" 
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
+                pathname === "/lms" 
+                  ? "bg-gradient-to-r from-[#1E2B88] to-[#E01E6A] text-white shadow-xs font-bold" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
               }`}
             >
-              <Gift className="w-4 h-4 text-amber-500 dark:text-amber-400" /> Refer & Earn
+              <Laptop className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-pink-500 dark:text-pink-400" /> LMS Portal
+            </Link>
+
+            {/* Job Openings */}
+            <Link 
+              href="/job-openings" 
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
+                pathname === "/job-openings" 
+                  ? "bg-white dark:bg-slate-700 text-indigo-700 dark:text-indigo-300 shadow-xs font-bold" 
+                  : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
+              }`}
+            >
+              <Briefcase className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-indigo-600 dark:text-indigo-400" /> Job Openings
             </Link>
 
             {/* Notes & PDFs */}
             <Link 
               href="/study-material" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
                 pathname === "/study-material" 
                   ? "bg-white dark:bg-slate-700 text-sky-600 dark:text-sky-300 shadow-xs font-bold" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
               }`}
             >
-              <FileText className="w-4 h-4 text-sky-600 dark:text-sky-400" /> Notes & PDFs
+              <FileText className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-sky-600 dark:text-sky-400" /> Notes & PDFs
+            </Link>
+
+            {/* Refer & Earn */}
+            <Link 
+              href="/refer-and-earn" 
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
+                pathname === "/refer-and-earn" 
+                  ? "bg-white dark:bg-slate-700 text-amber-600 dark:text-amber-300 shadow-xs font-bold" 
+                  : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
+              }`}
+            >
+              <Gift className="w-3.5 h-3.5 2xl:w-4 2xl:h-4 text-amber-500 dark:text-amber-400" /> Refer & Earn
             </Link>
 
             {/* About Us */}
             <Link 
               href="/about-us" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
                 pathname === "/about-us" 
                   ? "bg-white dark:bg-slate-700 text-purple-600 dark:text-purple-300 shadow-xs font-bold" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
@@ -358,22 +383,10 @@ export default function Navbar() {
               About Us
             </Link>
 
-            {/* LMS Portal */}
-            <Link 
-              href="/lms" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
-                pathname === "/lms" 
-                  ? "bg-gradient-to-r from-[#1E2B88] to-[#E01E6A] text-white shadow-xs font-bold" 
-                  : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
-              }`}
-            >
-              <Laptop className="w-4 h-4 text-pink-500 dark:text-pink-400" /> LMS Portal
-            </Link>
-
             {/* Contact Us */}
             <Link 
               href="/contact-us" 
-              className={`px-4 py-2 text-sm font-semibold rounded-full transition-all flex items-center gap-1.5 whitespace-nowrap ${
+              className={`px-2 xl:px-2.5 2xl:px-3.5 py-2 text-xs 2xl:text-sm font-semibold rounded-full transition-all flex items-center gap-1 whitespace-nowrap ${
                 pathname === "/contact-us" 
                   ? "bg-white dark:bg-slate-700 text-purple-600 dark:text-purple-300 shadow-xs font-bold" 
                   : "text-slate-700 dark:text-slate-200 hover:bg-white dark:hover:bg-slate-700 hover:text-[#1E2B88] dark:hover:text-white"
@@ -473,11 +486,19 @@ export default function Navbar() {
             </Link>
 
             <Link 
-              href="/refer-and-earn" 
+              href="/lms" 
+              onClick={() => setMobileMenuOpen(false)}
+              className="block px-4 py-2.5 rounded-lg text-base font-bold text-white jvm-gradient-bg flex items-center gap-2 shadow-sm"
+            >
+              <Laptop className="w-4 h-4 text-white" /> JVM LMS Portal Landing Page
+            </Link>
+
+            <Link 
+              href="/job-openings" 
               onClick={() => setMobileMenuOpen(false)}
               className="block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2"
             >
-              <Gift className="w-4 h-4 text-amber-500 dark:text-amber-400" /> Refer & Earn Money
+              <Briefcase className="w-4 h-4 text-indigo-600 dark:text-indigo-400" /> Job Openings
             </Link>
 
             <Link 
@@ -489,11 +510,11 @@ export default function Navbar() {
             </Link>
 
             <Link 
-              href="/lms" 
+              href="/refer-and-earn" 
               onClick={() => setMobileMenuOpen(false)}
-              className="block px-4 py-2.5 rounded-lg text-base font-bold text-white jvm-gradient-bg flex items-center gap-2 shadow-sm"
+              className="block px-4 py-2.5 rounded-lg text-base font-semibold text-slate-800 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 flex items-center gap-2"
             >
-              <Laptop className="w-4 h-4 text-white" /> JVM LMS Portal Landing Page
+              <Gift className="w-4 h-4 text-amber-500 dark:text-amber-400" /> Refer & Earn Money
             </Link>
 
             <Link 

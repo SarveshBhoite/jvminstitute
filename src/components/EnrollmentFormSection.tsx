@@ -269,11 +269,14 @@ export default function EnrollmentFormSection() {
                           className="w-full max-w-full px-3 sm:px-4 py-2.5 sm:py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 text-slate-900 dark:text-white text-xs sm:text-sm font-medium focus:outline-none focus:border-indigo-500 dark:focus:border-indigo-400 focus:ring-2 focus:ring-indigo-500/20 transition-all appearance-none cursor-pointer pr-8 truncate"
                         >
                           <option value="Data Engineering Course">Data Engineering</option>
+                          <option value="Data Engineering with Agentic AI">Data Engineering with Agentic AI</option>
                           <option value="Data Engineering with Gen AI">Data Engineering with Gen AI</option>
-                          <option value="Gen AI">Generative AI</option>
+                          <option value="AI Engineering">AI Engineering</option>
                           <option value="Basic AI & ML">Basic AI &amp; ML</option>
                           <option value="Advanced AI & Machine Learning">Advanced AI &amp; ML</option>
                           <option value="Claude AI">Claude AI</option>
+                          <option value="Gen AI">Generative AI</option>
+                          <option value="Agentic AI">Agentic AI</option>
                         </select>
                         <ChevronDown className="w-4 h-4 text-slate-400 absolute right-4 top-1/2 transform -translate-y-1/2 pointer-events-none" />
                       </div>

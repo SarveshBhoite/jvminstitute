@@ -146,8 +146,18 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/data-engineering-with-agentic-ai-course-in-pune" className="hover:text-white transition-colors">
+                  Data Engineering with Agentic AI
+                </Link>
+              </li>
+              <li>
                 <Link href="/data-engineering-with-genai-course-in-pune" className="hover:text-white transition-colors">
                   Data Engineering with GenAI
+                </Link>
+              </li>
+              <li>
+                <Link href="/ai-engineering-course-in-pune" className="hover:text-white transition-colors">
+                  AI Engineering
                 </Link>
               </li>
               <li>
@@ -168,6 +178,11 @@ export default function Footer() {
               <li>
                 <Link href="/generative-ai-course-in-pune" className="hover:text-white transition-colors">
                   Generative AI Specialization
+                </Link>
+              </li>
+              <li>
+                <Link href="/agentic-ai-course-in-pune" className="hover:text-white transition-colors">
+                  Agentic AI
                 </Link>
               </li>
             </ul>
