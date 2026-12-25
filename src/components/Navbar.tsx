@@ -409,12 +409,14 @@ export default function Navbar() {
                 {theme === "dark" ? <Sun className="w-4 h-4 text-amber-400" /> : <Moon className="w-4 h-4 text-slate-700" />}
               </button>
             )}
-            <button 
-              onClick={() => openEnrollModal("Data Engineering Course", "Course Inquiry & Admissions")} 
-              className="bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 text-white px-5 py-2.5 rounded-full text-xs md:text-sm font-bold shadow-md hover:opacity-95 transition-all flex items-center gap-2 whitespace-nowrap cursor-pointer border border-slate-700"
-            >
-              <PhoneCall className="w-4 h-4" /> Enroll Now
-            </button>
+            {pathname !== "/job-openings" && (
+              <button 
+                onClick={() => openEnrollModal("Data Engineering Course", "Course Inquiry & Admissions")} 
+                className="bg-slate-900 dark:bg-slate-800 hover:bg-slate-800 text-white px-5 py-2.5 rounded-full text-xs md:text-sm font-bold shadow-md hover:opacity-95 transition-all flex items-center gap-2 whitespace-nowrap cursor-pointer border border-slate-700"
+              >
+                <PhoneCall className="w-4 h-4" /> Enroll Now
+              </button>
+            )}
           </div>
 
           {/* Mobile Right Bar including Theme Toggle & Drawer Button */}

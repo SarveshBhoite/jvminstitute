@@ -8,43 +8,21 @@ import Footer from "@/components/Footer";
 import LeadEnquiryModal, { openEnrollModal } from "@/components/LeadEnquiryModal";
 import {
   Briefcase,
-  MapPin,
-  Clock,
   IndianRupee,
   Search,
   Sparkles,
-  ArrowRight,
   Building2,
-  CheckCircle2,
-  Filter,
   RotateCcw,
   Users,
   TrendingUp,
   ShieldCheck,
 } from "lucide-react";
 
-type JobCategory =
-  | "Data Engineering"
-  | "AI & ML"
-  | "Gen AI & Agentic AI";
-
-type WorkMode = "Hybrid" | "Onsite" | "Remote";
-
 interface JobOpening {
   id: string;
   title: string;
   company: string;
-  category: JobCategory;
-  course: string;
-  location: string;
-  mode: WorkMode;
-  experience: string;
   salary: string;
-  type: "Full-Time" | "Internship";
-  posted: string;
-  summary: string;
-  skills: string[];
-  highlights: string[];
 }
 
 // Manage job openings here — add, edit, or remove listings as new roles open up.
@@ -53,145 +31,65 @@ const jobOpenings: JobOpening[] = [
     id: "job-1",
     title: "Data Engineer (PySpark & Azure)",
     company: "Enterprise IT Partner",
-    category: "Data Engineering",
-    course: "Data Engineering Course",
-    location: "Pune (Hinjewadi)",
-    mode: "Hybrid",
-    experience: "1–3 Years",
     salary: "₹6 – ₹12 LPA",
-    type: "Full-Time",
-    posted: "Open Now",
-    summary:
-      "Build and optimize scalable ETL pipelines using PySpark, Azure Data Factory, Databricks, and Delta Lake for enterprise analytics platforms.",
-    skills: ["SQL", "Python", "PySpark", "Databricks", "Azure ADF", "Delta Lake"],
-    highlights: [
-      "Work on Medallion Lakehouse architecture",
-      "Collaborate with analytics and BI stakeholders",
-      "Structured onboarding and growth track",
-    ],
   },
   {
     id: "job-2",
     title: "Data Engineer with Agentic AI",
     company: "Cloud Data Consulting Firm",
-    category: "Gen AI & Agentic AI",
-    course: "Data Engineering with Agentic AI",
-    location: "Pune (Baner)",
-    mode: "Hybrid",
-    experience: "0–3 Years",
     salary: "₹7 – ₹14 LPA",
-    type: "Full-Time",
-    posted: "Open Now",
-    summary:
-      "Design autonomous, self-healing data workflows combining Airflow, Spark, and multi-agent LLM orchestration using LangGraph, CrewAI, and MCP.",
-    skills: ["Python", "PySpark", "Airflow", "LangGraph", "CrewAI", "MCP"],
-    highlights: [
-      "Build tool-using data quality and monitoring agents",
-      "Deploy agent services with FastAPI and Docker",
-      "Direct mentorship from principal architects",
-    ],
   },
   {
     id: "job-3",
     title: "AI Engineer (LLMs & RAG)",
     company: "AI Product Startup",
-    category: "Gen AI & Agentic AI",
-    course: "AI Engineering",
-    location: "Pune / Bengaluru",
-    mode: "Remote",
-    experience: "1–4 Years",
     salary: "₹8 – ₹16 LPA",
-    type: "Full-Time",
-    posted: "Open Now",
-    summary:
-      "Develop production RAG pipelines, vector search systems, and enterprise LLM applications with evaluation, guardrails, and API deployment.",
-    skills: ["Python", "LLMs", "LangChain", "RAG", "Vector DBs", "FastAPI"],
-    highlights: [
-      "Own end-to-end LLM feature development",
-      "Evaluate latency, cost, and answer accuracy",
-      "Flexible remote engineering culture",
-    ],
   },
   {
     id: "job-4",
     title: "Junior Python & ML Engineer",
     company: "Analytics Solutions MNC",
-    category: "AI & ML",
-    course: "Basic AI & ML",
-    location: "Pune (Kharadi)",
-    mode: "Onsite",
-    experience: "0–2 Years",
     salary: "₹4.5 – ₹8 LPA",
-    type: "Full-Time",
-    posted: "Open Now",
-    summary:
-      "Support end-to-end machine learning workflows including data cleaning, EDA, feature engineering, model training, and predictive reporting.",
-    skills: ["Python", "Pandas", "NumPy", "Scikit-Learn", "SQL", "Statistics"],
-    highlights: [
-      "Ideal for freshers and career switchers",
-      "Hands-on exposure to real business datasets",
-      "Clear progression into senior ML roles",
-    ],
   },
   {
     id: "job-5",
     title: "Agentic AI Developer",
     company: "Enterprise Automation Company",
-    category: "Gen AI & Agentic AI",
-    course: "Agentic AI",
-    location: "Pune (Magarpatta)",
-    mode: "Hybrid",
-    experience: "1–3 Years",
     salary: "₹7 – ₹15 LPA",
-    type: "Full-Time",
-    posted: "Open Now",
-    summary:
-      "Architect autonomous multi-agent workflows connected to enterprise databases, REST APIs, and internal knowledge systems using modern AI frameworks.",
-    skills: ["LangGraph", "CrewAI", "AutoGen", "Claude API", "MCP", "Docker"],
-    highlights: [
-      "Design human-in-the-loop approval and control flows",
-      "Integrate agents with SQL and internal tools",
-      "High-visibility AI transformation projects",
-    ],
+  },
+  {
+    id: "job-6",
+    title: "Gen AI Developer (LangChain & RAG)",
+    company: "Digital Innovation Lab",
+    salary: "₹6.5 – ₹13 LPA",
+  },
+  {
+    id: "job-7",
+    title: "Databricks Data Engineer",
+    company: "Global Consulting Partner",
+    salary: "₹8 – ₹15 LPA",
+  },
+  {
+    id: "job-8",
+    title: "Machine Learning Engineer",
+    company: "FinTech Analytics Firm",
+    salary: "₹7 – ₹14 LPA",
   },
 ];
 
-const CATEGORIES: Array<"All" | JobCategory> = [
-  "All",
-  "Data Engineering",
-  "Gen AI & Agentic AI",
-  "AI & ML",
-];
-
-const MODES: Array<"All" | WorkMode> = ["All", "Hybrid", "Onsite", "Remote"];
-
 export default function JobOpeningsPage() {
   const [searchQuery, setSearchQuery] = useState("");
-  const [selectedCategory, setSelectedCategory] = useState<"All" | JobCategory>("All");
-  const [selectedMode, setSelectedMode] = useState<"All" | WorkMode>("All");
-  const [expandedJobId, setExpandedJobId] = useState<string | null>(null);
 
   const filteredJobs = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
-    return jobOpenings.filter((job) => {
-      const matchesCategory =
-        selectedCategory === "All" || job.category === selectedCategory;
-      const matchesMode = selectedMode === "All" || job.mode === selectedMode;
-      const matchesSearch =
-        !query ||
+    if (!query) return jobOpenings;
+    return jobOpenings.filter(
+      (job) =>
         job.title.toLowerCase().includes(query) ||
         job.company.toLowerCase().includes(query) ||
-        job.location.toLowerCase().includes(query) ||
-        job.skills.some((skill) => skill.toLowerCase().includes(query));
-      return matchesCategory && matchesMode && matchesSearch;
-    });
-  }, [searchQuery, selectedCategory, selectedMode]);
-
-  const resetFilters = () => {
-    setSearchQuery("");
-    setSelectedCategory("All");
-    setSelectedMode("All");
-  };
+        job.salary.toLowerCase().includes(query)
+    );
+  }, [searchQuery]);
 
   return (
     <div className="min-h-screen flex flex-col bg-[#FAFAFC] dark:bg-[#0B0F19] transition-colors duration-300 overflow-x-hidden">
@@ -248,7 +146,7 @@ export default function JobOpeningsPage() {
                     type="text"
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
-                    placeholder="Search by role, skill (PySpark, LangGraph, RAG), or location..."
+                    placeholder="Search by opening, company name, or salary..."
                     className="w-full pl-11 sm:pl-12 pr-4 py-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-900 dark:text-white text-sm font-medium shadow-md focus:outline-none focus:border-purple-500 focus:ring-2 focus:ring-purple-500/20 transition-all"
                   />
                 </div>
@@ -297,51 +195,9 @@ export default function JobOpeningsPage() {
           </div>
         </section>
 
-        {/* Filters & Listings */}
+        {/* Job Cards Grid: 4 Cards Per Row */}
         <section className="py-10 sm:py-16">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            {/* Filter Controls */}
-            <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-8 p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-xs">
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
-                  <Filter className="w-3.5 h-3.5" /> Domain:
-                </span>
-                {CATEGORIES.map((category) => (
-                  <button
-                    key={category}
-                    onClick={() => setSelectedCategory(category)}
-                    className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
-                      selectedCategory === category
-                        ? "jvm-gradient-bg text-white shadow-xs"
-                        : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
-                    }`}
-                  >
-                    {category}
-                  </button>
-                ))}
-              </div>
-
-              <div className="flex flex-wrap items-center gap-2">
-                <span className="text-xs font-extrabold uppercase tracking-wider text-slate-500 dark:text-slate-400 mr-1">
-                  Mode:
-                </span>
-                {MODES.map((mode) => (
-                  <button
-                    key={mode}
-                    onClick={() => setSelectedMode(mode)}
-                    className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
-                      selectedMode === mode
-                        ? "bg-[#1E2B88] text-white shadow-xs"
-                        : "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700"
-                    }`}
-                  >
-                    {mode}
-                  </button>
-                ))}
-              </div>
-            </div>
-
-            {/* Result count */}
             <div className="flex items-center justify-between mb-6">
               <p className="text-xs sm:text-sm font-bold text-slate-600 dark:text-slate-300">
                 Showing{" "}
@@ -350,134 +206,42 @@ export default function JobOpeningsPage() {
                 </span>{" "}
                 {filteredJobs.length === 1 ? "opening" : "openings"}
               </p>
-              {(searchQuery ||
-                selectedCategory !== "All" ||
-                selectedMode !== "All") && (
+              {searchQuery && (
                 <button
-                  onClick={resetFilters}
+                  onClick={() => setSearchQuery("")}
                   className="inline-flex items-center gap-1.5 text-xs font-bold text-purple-600 dark:text-purple-400 hover:underline cursor-pointer"
                 >
-                  <RotateCcw className="w-3.5 h-3.5" /> Reset Filters
+                  <RotateCcw className="w-3.5 h-3.5" /> Clear Search
                 </button>
               )}
             </div>
 
-            {/* Job Cards Grid */}
             {filteredJobs.length > 0 ? (
-              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                {filteredJobs.map((job) => {
-                  const isExpanded = expandedJobId === job.id;
-                  return (
-                    <motion.article
-                      key={job.id}
-                      initial={{ opacity: 0, y: 18 }}
-                      animate={{ opacity: 1, y: 0 }}
-                      className="bg-white dark:bg-slate-900 rounded-3xl p-5 sm:p-6 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-purple-300 dark:hover:border-purple-700 transition-all duration-300 flex flex-col justify-between gap-4"
-                    >
-                      <div className="space-y-4">
-                        {/* Badges */}
-                        <div className="flex items-center justify-between gap-2 flex-wrap">
-                          <span className="px-2.5 py-1 rounded-full text-[11px] font-extrabold bg-purple-100 dark:bg-purple-950/80 text-[#7C248C] dark:text-purple-300">
-                            {job.category}
-                          </span>
-                          <span className="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-100 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300">
-                            {job.mode}
-                          </span>
-                        </div>
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                {filteredJobs.map((job) => (
+                  <motion.article
+                    key={job.id}
+                    initial={{ opacity: 0, y: 18 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm hover:shadow-xl hover:border-purple-300 dark:hover:border-purple-700 transition-all duration-300 flex flex-col justify-between gap-4"
+                  >
+                    <div className="space-y-3">
+                      <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
+                        {job.title}
+                      </h2>
 
-                        {/* Title & Company */}
-                        <div>
-                          <h2 className="text-lg font-extrabold text-slate-900 dark:text-white leading-snug">
-                            {job.title}
-                          </h2>
-                          <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-500 dark:text-slate-400 mt-1">
-                            <Building2 className="w-3.5 h-3.5 shrink-0" />
-                            <span>{job.company}</span>
-                            <span>•</span>
-                            <span>{job.type}</span>
-                          </div>
-                        </div>
-
-                        {/* Summary */}
-                        <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                          {job.summary}
-                        </p>
-
-                        {/* Meta info */}
-                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/60 p-3 rounded-2xl border border-slate-100 dark:border-slate-800">
-                          <div className="flex items-center gap-1.5">
-                            <MapPin className="w-3.5 h-3.5 text-pink-500 shrink-0" />
-                            <span className="truncate">{job.location}</span>
-                          </div>
-                          <div className="flex items-center gap-1.5">
-                            <Clock className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
-                            <span className="truncate">{job.experience}</span>
-                          </div>
-                          <div className="flex items-center gap-1.5 sm:col-span-2">
-                            <IndianRupee className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
-                            <span>{job.salary}</span>
-                          </div>
-                        </div>
-
-                        {/* Skills */}
-                        <div className="flex flex-wrap gap-1.5">
-                          {job.skills.map((skill) => (
-                            <span
-                              key={skill}
-                              className="px-2.5 py-1 rounded-lg text-[11px] font-bold bg-purple-50 dark:bg-purple-950/50 text-purple-700 dark:text-purple-300 border border-purple-200/50 dark:border-purple-800/50"
-                            >
-                              {skill}
-                            </span>
-                          ))}
-                        </div>
-
-                        {/* Expandable Highlights */}
-                        {isExpanded && (
-                          <div className="pt-3 border-t border-slate-100 dark:border-slate-800 space-y-2">
-                            <span className="text-[10px] font-extrabold uppercase tracking-wider text-slate-400">
-                              Role Highlights
-                            </span>
-                            <ul className="space-y-1.5">
-                              {job.highlights.map((item) => (
-                                <li
-                                  key={item}
-                                  className="flex items-start gap-2 text-xs font-medium text-slate-700 dark:text-slate-300"
-                                >
-                                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-500 shrink-0 mt-0.5" />
-                                  <span>{item}</span>
-                                </li>
-                              ))}
-                            </ul>
-                          </div>
-                        )}
+                      <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600 dark:text-slate-300">
+                        <Building2 className="w-4 h-4 text-indigo-500 shrink-0" />
+                        <span>{job.company}</span>
                       </div>
+                    </div>
 
-                      {/* Actions */}
-                      <div className="flex items-center gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
-                        <button
-                          onClick={() =>
-                            setExpandedJobId(isExpanded ? null : job.id)
-                          }
-                          className="flex-1 py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-slate-700 dark:text-slate-200 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors cursor-pointer"
-                        >
-                          {isExpanded ? "Hide Details" : "View Details"}
-                        </button>
-                        <button
-                          onClick={() =>
-                            openEnrollModal(
-                              job.course,
-                              "Placement Support Inquiry"
-                            )
-                          }
-                          className="flex-1 py-2.5 px-3 rounded-xl jvm-gradient-bg text-white text-xs font-extrabold shadow-sm hover:opacity-95 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
-                        >
-                          <span>Apply Now</span>
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </button>
-                      </div>
-                    </motion.article>
-                  );
-                })}
+                    <div className="flex items-center gap-1.5 pt-3 border-t border-slate-100 dark:border-slate-800 text-sm font-extrabold text-emerald-700 dark:text-emerald-400">
+                      <IndianRupee className="w-4 h-4 shrink-0" />
+                      <span>{job.salary}</span>
+                    </div>
+                  </motion.article>
+                ))}
               </div>
             ) : (
               <div className="text-center py-16 px-4 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 space-y-4">
@@ -486,14 +250,13 @@ export default function JobOpeningsPage() {
                   No matching job openings found
                 </h3>
                 <p className="text-sm text-slate-500 dark:text-slate-400">
-                  Try clearing your filters or searching with a different skill
-                  or role keyword.
+                  Try searching with a different opening or company name.
                 </p>
                 <button
-                  onClick={resetFilters}
+                  onClick={() => setSearchQuery("")}
                   className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl jvm-gradient-bg text-white text-sm font-bold cursor-pointer"
                 >
-                  <RotateCcw className="w-4 h-4" /> Clear All Filters
+                  <RotateCcw className="w-4 h-4" /> Clear Search
                 </button>
               </div>
             )}
