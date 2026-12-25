@@ -622,12 +622,14 @@ export default function ReferAndEarnPage() {
                           className="w-full px-3.5 py-2.5 sm:px-4 sm:py-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs text-slate-900 dark:text-white focus:ring-2 focus:ring-purple-500/50 outline-none cursor-pointer"
                         >
                           <option value="Data Engineering Course">Data Engineering Course</option>
+                          <option value="Data Engineering with Agentic AI">Data Engineering with Agentic AI</option>
                           <option value="Data Engineering with Gen AI">Data Engineering with Gen AI</option>
-                          <option value="Generative AI Course">Generative AI Course</option>
-                          <option value="Claude AI Course">Claude AI Course</option>
-                          <option value="Cloud AI Course">Cloud AI Course</option>
+                          <option value="AI Engineering">AI Engineering</option>
                           <option value="Basic AI & ML Course">Basic AI &amp; ML Course</option>
                           <option value="Advanced AI & Machine Learning Course">Advanced AI &amp; Machine Learning Course</option>
+                          <option value="Claude AI Course">Claude AI Course</option>
+                          <option value="Gen AI Course">Gen AI Course</option>
+                          <option value="Agentic AI">Agentic AI</option>
                         </select>
                       </div>
 

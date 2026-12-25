@@ -1574,11 +1574,14 @@ export default function OurCoursesPage() {
                     className="w-full px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500 bg-slate-50 dark:bg-slate-800 text-slate-900 dark:text-white"
                   >
                     <option value="Data Engineering Course">Data Engineering Course</option>
+                    <option value="Data Engineering with Agentic AI">Data Engineering with Agentic AI</option>
                     <option value="Data Engineering with Gen AI">Data Engineering with Gen AI</option>
-                    <option value="Gen AI">Gen AI</option>
+                    <option value="AI Engineering">AI Engineering</option>
                     <option value="Basic AI &amp; ML">Basic AI &amp; ML</option>
                     <option value="Advanced AI &amp; Machine Learning">Advanced AI &amp; Machine Learning</option>
                     <option value="Claude AI">Claude AI</option>
+                    <option value="Gen AI">Gen AI</option>
+                    <option value="Agentic AI">Agentic AI</option>
                   </select>
                 </div>
 
